@@ -17,7 +17,7 @@ canvas{display:block;width:100%;height:100%}
 <canvas id="v"></canvas><div id="t"></div><div id="c"></div>
 <script>
 // ===== МОЖНО МЕНЯТЬ =====
-const TITLE='для тебя:';
+const TITLE='ты мне нравишься🫶🏾';
 const WORD='люблютебя ';
 // ========================
 if(window.Telegram&&Telegram.WebApp){Telegram.WebApp.ready();Telegram.WebApp.expand();}
@@ -111,7 +111,7 @@ function frame(ms){
     g.drawImage(glyph('✦',i%2?15:10,cell),cx+Math.cos(ang)*rad-cell*2.5,cy+Math.sin(ang)*rad-cell*2.5,cell*5,cell*5);
   }
   g.globalAlpha=1;
-  document.getElementById('t').textContent=TITLE.slice(0,Math.floor(t*6))+(ms%900<450?'|':' ');
+  document.getElementById('t').textContent=Array.from(TITLE).slice(0,Math.floor(t*6)).join('')+(ms%900<450?'|':' ');
   requestAnimationFrame(frame);
 }
 requestAnimationFrame(frame);
